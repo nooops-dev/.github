@@ -8,12 +8,15 @@
 
 Encrypted API key vault, scoped credential proxy, and phone passkey approvals for Claude Code, Cursor, Codex, OpenCode, and MCP agents.
 
-[![Website](https://img.shields.io/badge/website-nooops.dev-4BE277.svg)](https://nooops.dev)
-[![App](https://img.shields.io/badge/vault-app.nooops.dev-141C24.svg)](https://app.nooops.dev)
-[![Release](https://img.shields.io/github/v/release/nooops-dev/nooops?color=4BE277)](https://github.com/nooops-dev/nooops/releases/latest)
-[![Discussions](https://img.shields.io/badge/community-Discussions-4BE277.svg)](https://github.com/nooops-dev/nooops/discussions)
+[![Website](https://img.shields.io/badge/website-nooops.dev-4BE277.svg)](https://nooops.dev) [![App](https://img.shields.io/badge/vault-app.nooops.dev-141C24.svg)](https://app.nooops.dev) [![Release](https://img.shields.io/github/v/release/nooops-dev/nooops?color=4BE277)](https://github.com/nooops-dev/nooops/releases/latest) [![Discussions](https://img.shields.io/badge/community-Discussions-4BE277.svg)](https://github.com/nooops-dev/nooops/discussions)
 
 </div>
+
+---
+
+**In short:** you save your API keys in NoOops, encrypted. Your AI agent gets a device token instead. When it makes a call, NoOops checks your rules, adds the real key and sends it on. Risky requests wait for your approval.
+
+<img src="https://raw.githubusercontent.com/nooops-dev/nooops/main/docs/assets/dashboard-approvals.png" alt="The approvals page: two risky requests waiting, with buttons to stop the device, deny or approve" width="100%" />
 
 ---
 
@@ -21,6 +24,7 @@ Encrypted API key vault, scoped credential proxy, and phone passkey approvals fo
 
 - **[`nooops-dev/nooops`](https://github.com/nooops-dev/nooops)** - **NoOops Community Edition** (Vault, Proxy, Dashboard, CLI, Linux `nooopsd` daemon, and standalone Docker + SQLite self-hosting).
 - **[Self-Hosting Guide](https://github.com/nooops-dev/nooops/blob/main/docs/SELF_HOSTING.md)** - Run on Docker, TrueNAS SCALE, or Tailscale Serve in one command (`docker compose up -d --build`) with zero cloud dependencies.
+- **[Hosted app](https://app.nooops.dev)** - We run it for you. New accounts need an invite from a member.
 - **[Security & Threat Model](https://nooops.dev/security)** - Plaintext key boundaries, AES-256-GCM + AAD encryption, TUF 2-of-3 signed releases, and coordinated disclosure.
 
 ---
